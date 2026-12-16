@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Test réseau Maquis</title></head>
+<body style="font:16px monospace;background:#e9dfc6;padding:20px"><h1>Test réseau</h1><pre id="o"></pre>
+<script src="https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js"></script>
+<script>
+const o = document.getElementById('o'), log = (s) => o.textContent += s + '\n';
+const code = 'maquis-vercors-1943-TEST' + Math.floor(Math.random() * 1e6);
+const host = new Peer(code);
+host.on('error', (e) => log('hôte erreur : ' + e.type));
+host.on('connection', (c) => c.on('data', (d) => { log('hôte a reçu : ' + d); c.send('bien reçu'); }));
+host.on('open', () => {
+  log('hôte ouvert : ' + code);
+  const cli = new Peer();
+  cli.on('error', (e) => log('client erreur : ' + e.type));
+  cli.on('open', () => {
+    log('client ouvert');
+    const c = cli.connect(code, { reliable: true });
+    c.on('open', () => { log('liaison WebRTC ouverte'); c.send('bonjour'); });
+    c.on('data', (d) => log('client a reçu : ' + d + '\nRÉSULTAT : OK'));
+  });
+});
+</script></body></html>

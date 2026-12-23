@@ -6,7 +6,7 @@ Rendu tiré de [The Golden Line](https://github.com/StarKnightt/golden-line), MI
 
 ## La journée de camp, à deux
 
-`camp/` : la partie complète (environ 35 minutes) façon Firewatch, seul ou à deux : la cuisine, le camp, le convoi, le parachutage, l'arrivée des Allemands (Chrome, Edge ou Firefox sur PC). L'un crée la partie, l'autre entre le code de quatre lettres. Têtes issues de MakeHuman (CC0), mouvements de la base CMU Mocap, moteur three.js (MIT).
+`camp/` : la partie complète (environ 35 minutes) en rendu réaliste, seul ou à deux : la cuisine, le camp, le convoi, le parachutage, l'arrivée des Allemands (Chrome, Edge ou Firefox sur PC). L'un crée la partie, l'autre entre le code de quatre lettres. Corps, peaux, habits et cheveux MakeHuman (CC0), objets, sapins, ciel et textures Poly Haven (CC0), mouvements de la base CMU Mocap, moteur three.js (MIT).
 
 Voix de synthèse Chatterbox (MIT). Outils, feu, pluie et avion : ElevenLabs. Cris d'oiseaux : xeno-canto, licence CC BY-NC-SA 4.0 (auteurs et numéros dans « Crédits », au menu), coupés et mis à niveau, usage non commercial.
 

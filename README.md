@@ -10,4 +10,4 @@ Rendu tiré de [The Golden Line](https://github.com/StarKnightt/golden-line), MI
 
 Voix de synthèse Chatterbox (MIT). Outils, feu, pluie et avion : ElevenLabs. Cris d'oiseaux : xeno-canto, licence CC BY-NC-SA 4.0 (auteurs et numéros dans « Crédits », au menu), coupés et mis à niveau, usage non commercial.
 
-Photos du menu : Wikimedia Commons, domaine public (« Maquis Haute-Savoie », « Maquisards dans la montagne de Lure en 1944 »).
+Photos du menu : collection de l'Association nationale des Pionniers et combattants volontaires du Vercors (ANPCVV), vercors-resistance.fr, droits réservés, avec son accord ; et Wikimedia Commons, domaine public (« Maquis Haute-Savoie », « Maquisards dans la montagne de Lure en 1944 »).
